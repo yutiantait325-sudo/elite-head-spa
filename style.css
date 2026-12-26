@@ -260,7 +260,41 @@ a { text-decoration: none; color: inherit; }
   display: flex;
   gap: 16px;
   flex-wrap: wrap;
-  margin-bottom: 40px;
+  margin-bottom: 16px;
+}
+.hero-giftcard {
+  margin-bottom: 28px;
+}
+.btn-giftcard {
+  display: block;
+  width: 100%;
+  background: var(--gold);
+  color: var(--navy);
+  border: 2px solid var(--gold);
+  padding: 15px 36px;
+  border-radius: 2px;
+  font-family: var(--font-head);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-align: center;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: var(--transition);
+  cursor: pointer;
+}
+.btn-giftcard:hover {
+  background: var(--gold-light);
+  border-color: var(--gold-light);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(201,162,39,0.4);
+}
+.giftcard-sub {
+  text-align: center;
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.45);
+  letter-spacing: 0.06em;
+  margin-top: 8px;
 }
 .hero-location {
   font-size: 0.8rem;
