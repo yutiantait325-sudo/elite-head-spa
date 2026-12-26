@@ -898,6 +898,16 @@ a { text-decoration: none; color: inherit; }
   }
   .hero-scroll { display: none; }
   .about-leaf { width: 220px; }
+  .hero-buttons {
+    flex-direction: column;
+  }
+  .hero-buttons .btn {
+    width: 100%;
+    text-align: center;
+  }
+  .btn-giftcard {
+    width: 100%;
+  }
 }
 
 @media (max-width: 480px) {
